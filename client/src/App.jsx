@@ -7,7 +7,6 @@ import Footer from './components/Footer'
 import MoviesDetails from './pages/MoviesDetails'
 import SeatLayout from './pages/SeatLayout'
 import Mybookings from './pages/Mybookings'
-import Dummy from './components/Dummy'
 
 import {Toaster} from "react-hot-toast"
 
@@ -24,7 +23,6 @@ import { useEffect } from 'react'
 import { useUser,useAuth, SignUp } from '@clerk/clerk-react'
 import {useDispatch,useSelector} from 'react-redux';
 import {setUser,setToken,fetchIsAdmin} from './redux/authSlice';
-import toast from 'react-hot-toast'
 
 const App = () => {
   const isAdminRoute=useLocation().pathname.startsWith('/admin');
@@ -92,7 +90,6 @@ const App = () => {
         
         <Route path='/theaters' element={<Movies/>} />
         <Route path='/releases' element={<Movies/>} />
-        <Route path='/favorites' element={<Dummy/>} />
 
         
          <Route path='/admin' element={ user ? <Layout /> : 

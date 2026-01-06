@@ -4,7 +4,6 @@ import { protectAdmin } from '../middlewares/auth.js';
 
 const showRouter = express.Router();
 
-
 showRouter.get('/now-playing',getNowPlayingMovies)  // this getNowPlaying func takes req,res as params ...response recieved at other end route
 
 //add protectAdmin

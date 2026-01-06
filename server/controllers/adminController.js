@@ -8,7 +8,7 @@ import User from '../models/User.js'
 
 
 export const isAdmin=async(req,res)=>{
-    res.json({success:true,isAdmin:true})     //the reason why we aren't checking admin or not here is, already middle protcedAdmin is added, if that passed then user is admin
+    res.json({success:true,isAdmin:true})     //the reason why we aren't checking admin or not(directly returnig sucess) here is, already middle protcedAdmin is added, if that passed then user is admin
 }
 
 
